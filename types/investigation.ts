@@ -80,3 +80,11 @@ export const AWS_S3_INVESTIGATION_STEPS = [
   "S3 Discovery",
   "AI Diagnosis",
 ] as const;
+
+export const CLOUD_COST_INVESTIGATION_STEPS = [
+  "Account Discovery",
+  "Resource Discovery",
+  "Unused Resource Analysis",
+  "Cost Estimation",
+  "AI Cost Analysis",
+] as const;

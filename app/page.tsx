@@ -1,5 +1,5 @@
-import { DemoAwsDashboard } from "@/components/aws/DemoAwsDashboard";
+import { DemoKubernetesDashboard } from "@/components/DemoKubernetesDashboard";
 
 export default function HomePage() {
-  return <DemoAwsDashboard />;
+  return <DemoKubernetesDashboard />;
 }
