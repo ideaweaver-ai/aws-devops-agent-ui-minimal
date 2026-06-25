@@ -22,9 +22,11 @@ Open [http://localhost:3000](http://localhost:3000).
 ## Deploy to Vercel
 
 1. Import this repository in [Vercel](https://vercel.com/new)
-2. Framework preset: **Next.js**
+2. Framework preset: **Next.js** (or **Services** — `vercel.json` declares the web service)
 3. No environment variables required for the demo
 4. Deploy
+
+If you see `Project framework is set to "services", but no services are declared`, ensure `vercel.json` is present in the repo root (it defines the Next.js `web` service).
 
 ## Demo tips
 
